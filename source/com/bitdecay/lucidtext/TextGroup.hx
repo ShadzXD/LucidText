@@ -112,7 +112,7 @@ class TextGroup extends FlxSpriteGroup {
 			// autoSize is why all the alignment works, so we need this enabled for this lib to work
 			letter.autoSize = true;
 
-			letter.wordWrap = false;
+			letter.wrap = NONE;
 
 			var active:EffectUpdater;
 			for (fx in parser.effects) {
