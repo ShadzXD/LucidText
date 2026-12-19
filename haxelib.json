@@ -9,7 +9,7 @@
 	"releasenote": "Initial alpha",
 	"contributors": ["MondayHopscotch"],
 	"dependencies": {
-	  "flixel": "5.3.1"
+	  "flixel": "5.6.2"
 	},
 	"main": "Main"
   }

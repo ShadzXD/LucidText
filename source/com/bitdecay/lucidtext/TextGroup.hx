@@ -77,6 +77,10 @@ class TextGroup extends FlxSpriteGroup {
 	public function loadText(text:String) {
 		// TODO: Do we have to worry about this? Likely better to have a pool instead of a complete refresh
 		clear();
+		// clear effects each time the text is removed 
+		while(activeEffects.length > 0){
+			activeEffects.pop();
+		}
 		while (allChars.length > 0) {
 			allChars.pop();
 		}
@@ -86,6 +90,8 @@ class TextGroup extends FlxSpriteGroup {
 		while (pageBreaks.length > 0) {
 			pageBreaks.pop();
 		}
+		//idfk 
+		wordLengths.clear();
 
 		rawText = text;
 
