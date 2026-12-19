@@ -1,5 +1,6 @@
 package;
 
+import flixel.group.FlxGroup.FlxTypedGroup;
 import flixel.text.FlxBitmapText;
 import openfl.display.FPS;
 import states.MainMenuState;
@@ -15,7 +16,7 @@ class LoadState extends FlxState {
 
 	var nextY = 0.0;
 
-	var texts = new Array<TextGroup>();
+	var texts = new FlxTypedGroup<TextGroup>();
 
 	var button:FlxButton;
 	var characterCount = 0;
@@ -27,7 +28,7 @@ class LoadState extends FlxState {
 		bgColor = FlxColor.WHITE;
 
 		strainNew(10);
-
+		add(texts);
 
 		button = new FlxButton(0, 0, "Back");
 		button.width = FlxG.width / 4;
@@ -38,10 +39,11 @@ class LoadState extends FlxState {
 		add(button);
 
 		fpsDisplay = new FlxBitmapText();
-		fpsDisplay.color = FlxColor.BLACK;
+		fpsDisplay.color = FlxColor.BLUE;
 		fpsDisplay.text = "FPS";
 		fpsDisplay.scale.set(2, 2);
 		fpsDisplay.updateHitbox();
+		
 		fpsDisplay.setPosition(0, button.y - fpsDisplay.height);
 		fpsDisplay.screenCenter(X);
 		add(fpsDisplay);
@@ -58,7 +60,7 @@ class LoadState extends FlxState {
 				FlxRect.get(10,nextY, 10000, 50),
 				"<color rgb=0x000000>Welcome to <wave>LucidText!!</wave> This is a <scrub>fairly long</scrub> piece of text to exhibit the very cool ability to do word wrapping and typing. <smaller>Patent pending</smaller></color>",
 				24);
-			add(txt);
+			texts.add(txt);
 			nextY += 2;
 
 			characterCount += txt.length;
@@ -70,7 +72,7 @@ class LoadState extends FlxState {
 	override public function update(elapsed:Float):Void {
 		super.update(elapsed);
 
-		if (frameCount == 60) {
+		if (frameCount == 35) {
 			frameCount = 0;
 			strainNew(5);
 		}
