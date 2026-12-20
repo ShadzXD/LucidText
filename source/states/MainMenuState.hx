@@ -2,7 +2,7 @@ package states;
 
 import flixel.math.FlxRect;
 import flixel.FlxObject;
-import com.bitdecay.lucidtext.TextGroup;
+import lucidtext.TextGroup;
 import flixel.FlxState;
 import flixel.FlxG;
 import flixel.ui.FlxButton;

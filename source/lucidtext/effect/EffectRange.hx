@@ -1,6 +1,6 @@
-package com.bitdecay.lucidtext.effect;
+package lucidtext.effect;
 
-import com.bitdecay.lucidtext.parse.TagLocation;
+import lucidtext.parse.TagLocation;
 
 /**
  * Ties an Effect to a given range of characters

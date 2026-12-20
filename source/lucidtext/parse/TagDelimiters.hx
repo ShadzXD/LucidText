@@ -1,4 +1,4 @@
-package com.bitdecay.lucidtext.parse;
+package lucidtext.parse;
 
 class TagDelimiters {
 	public static inline var TAG_OPEN = "<";

@@ -1,8 +1,8 @@
-package com.bitdecay.lucidtext.parse;
+package lucidtext.parse;
 
 import massive.munit.Assert;
 
-import com.bitdecay.lucidtext.parse.TextParser;
+import lucidtext.parse.TextParser;
 
 class TextParserTest {
 	@Test

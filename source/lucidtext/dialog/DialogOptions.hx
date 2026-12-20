@@ -1,4 +1,4 @@
-package com.bitdecay.lucidtext.dialog;
+package lucidtext.dialog;
 
 import flixel.math.FlxRect;
 import flixel.input.keyboard.FlxKey;

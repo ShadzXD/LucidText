@@ -1,4 +1,4 @@
-package com.bitdecay.lucidtext.parse;
+package lucidtext.parse;
 
 class TagLocation {
 	public var position:Int;

@@ -1,6 +1,6 @@
-package com.bitdecay.lucidtext.effect.builtin;
+package lucidtext.effect.builtin;
 
-import com.bitdecay.lucidtext.properties.Setters;
+import lucidtext.properties.Setters;
 
 @description("(Extends speed) Sets typing to be 200% of the current speed")
 class Faster extends Speed {

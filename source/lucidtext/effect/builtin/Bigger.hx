@@ -1,6 +1,6 @@
-package com.bitdecay.lucidtext.effect.builtin;
+package lucidtext.effect.builtin;
 
-import com.bitdecay.lucidtext.properties.Setters;
+import lucidtext.properties.Setters;
 
 @description("(Extends size) Sets characters to be 50% bigger than their current size")
 class Bigger extends Size {

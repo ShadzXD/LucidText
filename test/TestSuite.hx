@@ -1,9 +1,9 @@
 import massive.munit.TestSuite;
 
-import com.bitdecay.lucidtext.parse.OptionsTest;
-import com.bitdecay.lucidtext.parse.ParserTest;
-import com.bitdecay.lucidtext.parse.TextParserTest;
-import com.bitdecay.lucidtext.effect.EffectRegistryTest;
+import lucidtext.parse.OptionsTest;
+import lucidtext.parse.ParserTest;
+import lucidtext.parse.TextParserTest;
+import lucidtext.effect.EffectRegistryTest;
 
 /**
  * Auto generated Test Suite for MassiveUnit.

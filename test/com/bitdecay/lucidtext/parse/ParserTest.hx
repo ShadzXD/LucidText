@@ -1,14 +1,14 @@
-package com.bitdecay.lucidtext.parse;
+package lucidtext.parse;
 
-import com.bitdecay.lucidtext.effect.builtin.Shake;
-import com.bitdecay.lucidtext.effect.builtin.Bigger;
+import lucidtext.effect.builtin.Shake;
+import lucidtext.effect.builtin.Bigger;
 import massive.munit.Assert;
 
-import com.bitdecay.lucidtext.effect.builtin.Pause;
-import com.bitdecay.lucidtext.effect.builtin.Scrub;
-import com.bitdecay.lucidtext.effect.EffectRegistry;
-import com.bitdecay.lucidtext.effect.builtin.Wave;
-import com.bitdecay.lucidtext.parse.Parser;
+import lucidtext.effect.builtin.Pause;
+import lucidtext.effect.builtin.Scrub;
+import lucidtext.effect.EffectRegistry;
+import lucidtext.effect.builtin.Wave;
+import lucidtext.parse.Parser;
 
 class ParserTest {
 	@Test

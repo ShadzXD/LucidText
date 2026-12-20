@@ -1,4 +1,4 @@
-package com.bitdecay.lucidtext.parse;
+package lucidtext.parse;
 
 class Regex {
 	public static inline var GLOBAL_MODE = "g";

@@ -1,10 +1,10 @@
-package com.bitdecay.lucidtext.effect.builtin;
+package lucidtext.effect.builtin;
 
 import flixel.FlxG;
 import flixel.text.FlxBitmapText;
 import flixel.math.FlxPoint;
-import com.bitdecay.lucidtext.effect.Effect.EffectUpdater;
-import com.bitdecay.lucidtext.properties.Setters;
+import lucidtext.effect.Effect.EffectUpdater;
+import lucidtext.properties.Setters;
 
 @description("Adds shake to the affected characters")
 class Shake implements Effect {

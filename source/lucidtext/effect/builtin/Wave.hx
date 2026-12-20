@@ -1,6 +1,6 @@
-package com.bitdecay.lucidtext.effect.builtin;
+package lucidtext.effect.builtin;
 
-import com.bitdecay.lucidtext.properties.Setters;
+import lucidtext.properties.Setters;
 
 @description("A sine wave motion for the affected characters")
 class Wave extends Scrub {

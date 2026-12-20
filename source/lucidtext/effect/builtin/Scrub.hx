@@ -1,9 +1,9 @@
-package com.bitdecay.lucidtext.effect.builtin;
+package lucidtext.effect.builtin;
 
 import flixel.math.FlxPoint;
 import flixel.text.FlxBitmapText;
-import com.bitdecay.lucidtext.effect.Effect.EffectUpdater;
-import com.bitdecay.lucidtext.properties.Setters;
+import lucidtext.effect.Effect.EffectUpdater;
+import lucidtext.properties.Setters;
 
 @description("A circular motion for the affected characters")
 class Scrub implements Effect {

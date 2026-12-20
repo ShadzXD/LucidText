@@ -1,4 +1,4 @@
-package com.bitdecay.lucidtext.properties;
+package lucidtext.properties;
 
 typedef PropSetterFunc = (Dynamic, String, String) -> Void;
 

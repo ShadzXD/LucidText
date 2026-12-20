@@ -1,14 +1,14 @@
 package states;
 
-import com.bitdecay.lucidtext.TypeOptions;
+import lucidtext.TypeOptions;
 import flixel.math.FlxRect;
-import com.bitdecay.lucidtext.TypingGroup;
+import lucidtext.TypingGroup;
 import flixel.ui.FlxButton;
 import flixel.util.FlxColor;
 import flixel.FlxG;
 import misc.FlxBitmapTextFactory;
 import flixel.FlxState;
-import com.bitdecay.lucidtext.TextGroup;
+import lucidtext.TextGroup;
 
 class TypeEffectsState extends FlxState {
 	override public function create():Void {

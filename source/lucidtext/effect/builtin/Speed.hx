@@ -1,8 +1,8 @@
-package com.bitdecay.lucidtext.effect.builtin;
+package lucidtext.effect.builtin;
 
 import flixel.text.FlxBitmapText;
-import com.bitdecay.lucidtext.effect.Effect.EffectUpdater;
-import com.bitdecay.lucidtext.properties.Setters;
+import lucidtext.effect.Effect.EffectUpdater;
+import lucidtext.properties.Setters;
 
 @description("Allows setting the typing speed as a scalar of the current options")
 class Speed implements Effect {

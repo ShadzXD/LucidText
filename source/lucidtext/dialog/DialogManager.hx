@@ -1,4 +1,4 @@
-package com.bitdecay.lucidtext.dialog;
+package lucidtext.dialog;
 
 import haxe.Timer;
 import flixel.FlxG;
@@ -8,8 +8,8 @@ import flixel.FlxState;
 import flixel.math.FlxRect;
 import flixel.input.keyboard.FlxKey;
 
-import com.bitdecay.lucidtext.TypeOptions;
-import com.bitdecay.lucidtext.TypingGroup;
+import lucidtext.TypeOptions;
+import lucidtext.TypingGroup;
 
 class DialogManager extends FlxBasic {
 	static inline final FontSize = 10;

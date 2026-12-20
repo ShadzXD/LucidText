@@ -9,7 +9,7 @@ import flixel.ui.FlxButton;
 import flixel.math.FlxRect;
 import flixel.util.FlxColor;
 import flixel.FlxState;
-import com.bitdecay.lucidtext.TextGroup;
+import lucidtext.TextGroup;
 
 class LoadState extends FlxState {
 	var txt:TextGroup;

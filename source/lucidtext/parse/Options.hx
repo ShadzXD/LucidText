@@ -1,6 +1,6 @@
-package com.bitdecay.lucidtext.parse;
+package lucidtext.parse;
 
-import com.bitdecay.lucidtext.effect.Effect;
+import lucidtext.effect.Effect;
 
 class Options {
 	public static function parse(raw:String):Dynamic {

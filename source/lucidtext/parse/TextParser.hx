@@ -1,4 +1,4 @@
-package com.bitdecay.lucidtext.parse;
+package lucidtext.parse;
 
 class TextParser {
 	public var originalText:String;

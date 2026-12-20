@@ -1,21 +1,21 @@
-package com.bitdecay.lucidtext.effect;
+package lucidtext.effect;
 
 import haxe.rtti.Meta;
-import com.bitdecay.lucidtext.effect.builtin.Bigger;
-import com.bitdecay.lucidtext.effect.builtin.Callback;
-import com.bitdecay.lucidtext.effect.builtin.Color;
-import com.bitdecay.lucidtext.effect.builtin.Fade;
-import com.bitdecay.lucidtext.effect.builtin.Rainbow;
-import com.bitdecay.lucidtext.effect.builtin.Shake;
-import com.bitdecay.lucidtext.effect.builtin.Smaller;
-import com.bitdecay.lucidtext.effect.builtin.Scrub;
-import com.bitdecay.lucidtext.effect.builtin.Size;
-import com.bitdecay.lucidtext.effect.builtin.Speed;
-import com.bitdecay.lucidtext.effect.builtin.Slower;
-import com.bitdecay.lucidtext.effect.builtin.Faster;
-import com.bitdecay.lucidtext.effect.builtin.Wave;
-import com.bitdecay.lucidtext.effect.builtin.Pause;
-import com.bitdecay.lucidtext.effect.builtin.Page;
+import lucidtext.effect.builtin.Bigger;
+import lucidtext.effect.builtin.Callback;
+import lucidtext.effect.builtin.Color;
+import lucidtext.effect.builtin.Fade;
+import lucidtext.effect.builtin.Rainbow;
+import lucidtext.effect.builtin.Shake;
+import lucidtext.effect.builtin.Smaller;
+import lucidtext.effect.builtin.Scrub;
+import lucidtext.effect.builtin.Size;
+import lucidtext.effect.builtin.Speed;
+import lucidtext.effect.builtin.Slower;
+import lucidtext.effect.builtin.Faster;
+import lucidtext.effect.builtin.Wave;
+import lucidtext.effect.builtin.Pause;
+import lucidtext.effect.builtin.Page;
 
 typedef EffectMaker = () -> Effect;
 

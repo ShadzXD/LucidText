@@ -1,4 +1,4 @@
-package com.bitdecay.lucidtext;
+package lucidtext;
 
 class ModifiableOptions {
 	public var speedMultiplier:Float = 1.0;

@@ -1,7 +1,7 @@
 package;
 
 #if lucid_debug
-import com.bitdecay.lucidtext.effect.EffectRegistry;
+import lucidtext.effect.EffectRegistry;
 #end
 
 import openfl.display.FPS;

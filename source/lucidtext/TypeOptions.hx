@@ -1,4 +1,4 @@
-package com.bitdecay.lucidtext;
+package lucidtext;
 
 import flixel.math.FlxRect;
 import flixel.FlxSprite;

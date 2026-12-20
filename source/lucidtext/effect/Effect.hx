@@ -1,8 +1,8 @@
-package com.bitdecay.lucidtext.effect;
+package lucidtext.effect;
 
 import flixel.text.FlxBitmapText;
-import com.bitdecay.lucidtext.ModifiableOptions;
-import com.bitdecay.lucidtext.properties.Setters.PropSetterFunc;
+import lucidtext.ModifiableOptions;
+import lucidtext.properties.Setters.PropSetterFunc;
 
 /**
  * A function that takes in a delta time and returns true if the text should continue typing, false otherwise

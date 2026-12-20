@@ -7,9 +7,9 @@ import flixel.math.FlxRect;
 import flixel.ui.FlxButton;
 import flixel.util.FlxColor;
 
-import com.bitdecay.lucidtext.TypeOptions;
-import com.bitdecay.lucidtext.TypingGroup;
-import com.bitdecay.lucidtext.TextGroup;
+import lucidtext.TypeOptions;
+import lucidtext.TypingGroup;
+import lucidtext.TextGroup;
 
 import misc.FlxBitmapTextFactory;
 

@@ -6,7 +6,7 @@ import flixel.util.FlxColor;
 import flixel.FlxG;
 import misc.FlxBitmapTextFactory;
 import flixel.FlxState;
-import com.bitdecay.lucidtext.TextGroup;
+import lucidtext.TextGroup;
 
 class EffectExamplesState extends FlxState {
 	var xCoord = 20.0;

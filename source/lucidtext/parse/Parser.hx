@@ -1,8 +1,8 @@
-package com.bitdecay.lucidtext.parse;
+package lucidtext.parse;
 
-import com.bitdecay.lucidtext.parse.TextParser;
-import com.bitdecay.lucidtext.effect.EffectRange;
-import com.bitdecay.lucidtext.effect.EffectRegistry;
+import lucidtext.parse.TextParser;
+import lucidtext.effect.EffectRange;
+import lucidtext.effect.EffectRegistry;
 
 /**
  * Handles parsing a string with HTML-style effect tags

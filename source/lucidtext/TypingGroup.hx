@@ -1,7 +1,7 @@
-package com.bitdecay.lucidtext;
+package lucidtext;
 
-import com.bitdecay.lucidtext.effect.EffectRange;
-import com.bitdecay.lucidtext.parse.TagLocation;
+import lucidtext.effect.EffectRange;
+import lucidtext.parse.TagLocation;
 import flixel.FlxSprite;
 import flixel.math.FlxRect;
 import flixel.addons.display.FlxSliceSprite;

@@ -1,4 +1,4 @@
-package com.bitdecay.lucidtext.pool;
+package lucidtext.pool;
 
 import flixel.text.FlxBitmapText;
 import flixel.util.FlxPool;

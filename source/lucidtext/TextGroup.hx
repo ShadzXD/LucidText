@@ -1,13 +1,13 @@
-package com.bitdecay.lucidtext;
+package lucidtext;
 
 import flixel.math.FlxPoint;
 import flixel.group.FlxSpriteGroup;
 import flixel.math.FlxRect;
-import com.bitdecay.lucidtext.parse.Regex;
+import lucidtext.parse.Regex;
 import flixel.text.FlxBitmapText;
-import com.bitdecay.lucidtext.pool.LucidPooledText;
-import com.bitdecay.lucidtext.parse.Parser;
-import com.bitdecay.lucidtext.effect.Effect.EffectUpdater;
+import lucidtext.pool.LucidPooledText;
+import lucidtext.parse.Parser;
+import lucidtext.effect.Effect.EffectUpdater;
 
 /**
  * A group that holds all FlxBitmapText objects. This handles parsing the user

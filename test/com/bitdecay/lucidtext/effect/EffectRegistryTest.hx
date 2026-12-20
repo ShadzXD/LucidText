@@ -1,7 +1,7 @@
-package com.bitdecay.lucidtext.effect;
+package lucidtext.effect;
 
 import massive.munit.Assert;
-import com.bitdecay.lucidtext.effect.builtin.Scrub;
+import lucidtext.effect.builtin.Scrub;
 
 class EffectRegistryTest {
 	@Test
